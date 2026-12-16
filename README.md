@@ -4,7 +4,7 @@ Game hẹn hò chiến thuật tiếng Việt cho trình duyệt. Bạn gặp Ha
 
 ## Chơi ngay
 
-- Mở bản đóng gói `Hana.html` trong trình duyệt hiện đại có JavaScript. Tệp đã chứa mã, phông chữ và tranh. Nếu trình duyệt của cơ quan chặn tệp HTML cục bộ, hãy dùng bản web.
+- Mở [Hana.html](./release/Hana.html) trên GitHub, chọn **Download raw file** rồi mở tệp vừa tải bằng trình duyệt. Game có sẵn mã, phông chữ và tranh để chơi ngoại tuyến.
 - Mỗi ngày có bốn lượt vào 08:00, 13:00, 17:30 và 21:30. **Quan sát** để tìm manh mối. Bạn có thể xem lại manh mối trong cùng lượt. Gửi tin, giúp đỡ, để cô ấy nghỉ hoặc mời đi chơi sẽ dùng lượt.
 - Nhấn biểu tượng dấu trang cạnh tên Hana để ghim lời cô ấy. Sang ngày khác, mở **Sổ tay**, chọn **Gợi lại**, rồi viết một câu liên quan. Cô ấy cũng nhớ một số việc bạn từng làm cho cô.
 - **Mời đi chơi** cho phép chọn hoạt động và giờ. Với lời mời tự nhập, hãy ghi rõ thứ, giờ và hoạt động. Giờ đã qua sẽ không còn hiệu lực.
